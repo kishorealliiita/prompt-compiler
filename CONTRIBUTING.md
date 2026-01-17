@@ -6,7 +6,7 @@ Thank you for your interest in contributing! This document provides guidelines a
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/yourusername/prompt-compiler/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/kishorealliiita/prompt-compiler/issues)
 2. If not, create a new issue with:
    - Clear title and description
    - Steps to reproduce
@@ -58,7 +58,7 @@ Thank you for your interest in contributing! This document provides guidelines a
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/prompt-compiler.git
+git clone https://github.com/kishorealliiita/prompt-compiler.git
 cd prompt-compiler
 
 # Create virtual environment

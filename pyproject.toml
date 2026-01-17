@@ -38,10 +38,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/prompt-compiler"
-Documentation = "https://github.com/yourusername/prompt-compiler/tree/main/docs"
-Repository = "https://github.com/yourusername/prompt-compiler"
-Issues = "https://github.com/yourusername/prompt-compiler/issues"
+Homepage = "https://github.com/kishorealliiita/prompt-compiler"
+Documentation = "https://github.com/kishorealliiita/prompt-compiler/tree/main/docs"
+Repository = "https://github.com/kishorealliiita/prompt-compiler"
+Issues = "https://github.com/kishorealliiita/prompt-compiler/issues"
 
 [build-system]
 requires = ["hatchling"]

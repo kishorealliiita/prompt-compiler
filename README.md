@@ -4,6 +4,7 @@
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/kishorealliiita/prompt-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/kishorealliiita/prompt-compiler/actions/workflows/ci.yml)
 
 **Prompt Compiler** treats prompts like code: versioned, tested, scored, and improved with feedback. Instead of "prompting by vibes", this tool uses an automated evaluation loop to systematically optimize prompts until they meet your quality threshold.
 
@@ -23,7 +24,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/prompt-compiler.git
+git clone https://github.com/kishorealliiita/prompt-compiler.git
 cd prompt-compiler
 
 # Create virtual environment
@@ -253,6 +254,34 @@ pytest
 ruff check .
 ```
 
+### CI/CD
+
+This project uses GitHub Actions for continuous integration:
+
+- **Linting**: Runs `ruff` to check code quality
+- **Formatting**: Checks code formatting with `black`
+- **Testing**: Runs `pytest` on Python 3.9, 3.10, and 3.11
+- **Coverage**: Generates test coverage reports
+
+The CI workflow runs automatically on:
+- Push to `main`, `master`, or `develop` branches
+- Pull requests to `main`, `master`, or `develop` branches
+
+To run CI checks locally:
+```bash
+# Install dev dependencies
+pip install -e ".[dev]"
+
+# Run linting
+ruff check .
+
+# Check formatting
+black --check .
+
+# Run tests with coverage
+pytest --cov=app --cov-report=term-missing
+```
+
 ### Project Structure
 
 - **`app/`**: Main application code
@@ -263,6 +292,8 @@ ruff check .
 ## 🤝 Contributing
 
 Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+**Repository:** [https://github.com/kishorealliiita/prompt-compiler](https://github.com/kishorealliiita/prompt-compiler)
 
 ### Quick Contribution Guide
 
