@@ -1,0 +1,12 @@
+Task: {task_name}
+
+Description:
+{description}
+
+Constraints:
+{constraints}
+
+Output Schema:
+{schema}
+
+Based on the above specification, generate a prompt that will instruct a language model to perform this task correctly. The prompt should ensure the model follows all constraints and produces outputs matching the schema.

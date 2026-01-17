@@ -1,0 +1,56 @@
+[project]
+name = "prompt-compiler"
+version = "0.1.0"
+description = "Automatically generate, test, and refine prompts using evaluation-driven optimization with LangGraph"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Prompt Compiler Contributors"}
+]
+keywords = ["prompt-engineering", "langchain", "langgraph", "llm", "evaluation", "optimization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "langchain>=0.1.0",
+    "langchain-openai>=0.0.5",
+    "langgraph>=0.0.20",
+    "pydantic>=2.5.0",
+    "pyyaml>=6.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.11.0",
+    "ruff>=0.1.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/prompt-compiler"
+Documentation = "https://github.com/yourusername/prompt-compiler/tree/main/docs"
+Repository = "https://github.com/yourusername/prompt-compiler"
+Issues = "https://github.com/yourusername/prompt-compiler/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 100
+target-version = ['py39', 'py310', 'py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

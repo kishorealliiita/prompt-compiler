@@ -1,0 +1,22 @@
+[
+  {
+    "id": "case_001",
+    "input": "Service checkout started timing out after deploy 1.2.7. 5xx increased to 12%. DB connections saturated.",
+    "notes": "Should identify DB connection saturation + deploy correlation."
+  },
+  {
+    "id": "case_002",
+    "input": "Kafka consumer lag spiked. Autoscaling didn't trigger. Downstream payments delayed.",
+    "notes": "Should suggest scaling + check HPA metrics pipeline."
+  },
+  {
+    "id": "case_003",
+    "input": "User reports login failures. Auth service returning 500s. Redis cluster showing high latency.",
+    "notes": "Should identify Redis as potential root cause for auth failures."
+  },
+  {
+    "id": "case_004",
+    "input": "CDN cache miss rate increased 40%. Origin server CPU at 95%. Response times degraded.",
+    "notes": "Should suggest cache warming or origin scaling."
+  }
+]

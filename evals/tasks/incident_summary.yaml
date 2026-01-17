@@ -1,0 +1,16 @@
+task_name: incident_summary
+description: >
+  Summarize incident logs into a concise JSON object for on-call handoff.
+  The output should help the on-call engineer quickly understand what happened,
+  what the impact was, and what actions they should take next.
+constraints:
+  - "Output MUST be valid JSON (no markdown code fences)"
+  - "Output MUST include fields: root_cause, impact, next_actions, confidence"
+  - "confidence MUST be a float between 0 and 1"
+  - "next_actions MUST be a non-empty array of strings"
+  - "All string fields should be concise but informative"
+schema:
+  root_cause: string
+  impact: string
+  next_actions: array[string]
+  confidence: float
